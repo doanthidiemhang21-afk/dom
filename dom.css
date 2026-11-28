@@ -1,0 +1,9 @@
+#khung {
+      width: 200px;
+      padding: 20px;
+      margin-bottom: 20px;
+      background-color: #cce5ff;
+      text-align: center;
+      border: 1px solid #333;
+    }
+    img { margin: 10px 0; }

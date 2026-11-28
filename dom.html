@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="dom.css">
+</head>
+<body>
+    <h2>Truy xuất DOM</h2>
+
+  <!-- 1. Đổi nội dung thẻ div -->
+  <div id="khung" onmouseover="doiNoiDung()" onmouseout="traNoiDung()">Hover Me</div>
+
+  <!-- 2. Phóng to hình 10% -->
+  <img id="anh" src="snoopy.jpg" width="200" alt="Hình minh họa"
+       onmouseover="phongTo()" onmouseout="thuNho()">
+
+  <!-- 3. Hiển thị ngày giờ -->
+  <p><button onclick="hienNgayGio()">Xem ngày giờ hiện tại</button></p>
+
+  <!-- 4. Chuyển textbox sang IN HOA -->
+  <p>
+    <input type="text" id="o_nhap" placeholder="Nhập chữ vào đây">
+    <button onclick="inHoa()">IN HOA</button>
+  </p>
+    <script src="dom.js"></script>
+</body>
+</html>
